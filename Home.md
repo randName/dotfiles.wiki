@@ -6,6 +6,12 @@
 curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installer | bash
 ```
 
+[prereqs](https://github.com/pyenv/pyenv/wiki/common-build-problems)
+```shell
+sudo apt-get install make build-essential libssl-dev zlib1g-dev libbz2-dev \
+libreadline-dev libsqlite3-dev libncurses5-dev libncursesw5-dev libffi-dev liblzma-dev
+```
+
 ## [`nvm`](https://github.com/nvm-sh/nvm)
 Install
 ```shell
