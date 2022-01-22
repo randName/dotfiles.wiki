@@ -18,15 +18,15 @@ Install
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/master/install.sh | bash
 ```
 
-## [`rclone`](https://rclone.org/)
-[Install](https://rclone.org/install/)
-[Google Drive](https://rclone.org/drive/)
-
 `.zshlocal`
 ```shell
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"
 ```
+
+## [`rclone`](https://rclone.org/)
+[Install](https://rclone.org/install/)
+[Google Drive](https://rclone.org/drive/)
 
 ## to get `~foo`
 ```shell
