@@ -28,6 +28,12 @@ export NVM_DIR="$HOME/.nvm"
 [Install](https://rclone.org/install/)
 [Google Drive](https://rclone.org/drive/)
 
+## jupyter
+`.zshlocal`
+```shell
+export JUPYTER_CONFIG_DIR=$HOME/.dotfiles/jupyter
+```
+
 ## to get `~foo`
 ```shell
 hash -d foo=/foo/bar
