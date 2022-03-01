@@ -38,3 +38,8 @@ export JUPYTER_CONFIG_DIR=$HOME/.dotfiles/jupyter
 ```shell
 hash -d foo=/foo/bar
 ```
+
+## updating a submodule
+```shell
+git submodule update --remote <submodule_directory>
+```
