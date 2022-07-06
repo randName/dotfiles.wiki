@@ -20,8 +20,11 @@ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/master/install.sh | bash
 
 `.zshlocal`
 ```shell
+export DISPLAY=$(grep nameserver /etc/resolv.conf | awk '{print $2}'):0.0
+
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"
+[ -s "$PWD/.nvmrc" ] && nvm use  # activate version if .nvmrc exists
 ```
 
 ## [`rclone`](https://rclone.org/)
