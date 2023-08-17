@@ -29,21 +29,9 @@ export NVM_DIR="$HOME/.nvm"
 [Install](https://rclone.org/install/)
 [Google Drive](https://rclone.org/drive/)
 
-## jupyter
-`.zshlocal`
-```shell
-export JUPYTER_CONFIG_DIR=$HOME/.dotfiles/jupyter
-```
-
 ## to get `~foo`
 ```shell
 hash -d foo=/foo/bar
-```
-
-## `$DISPLAY` on WSL
-`.zshlocal`
-```shell
-export DISPLAY=$(grep nameserver /etc/resolv.conf | awk '{print $2}'):0.0
 ```
 
 ## updating a submodule
