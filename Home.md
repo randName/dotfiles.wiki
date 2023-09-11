@@ -1,5 +1,8 @@
 # Stuff
 
+## fonts
+The `vim` statusbar uses [Powerline fonts](https://github.com/powerline/fonts)
+
 ## [`pyenv`](https://github.com/pyenv/pyenv)
 [Install](https://github.com/pyenv/pyenv-installer)
 ```shell
